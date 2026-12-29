@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Photo Gallery | Philippines</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="gallery.js" defer></script>
+</head>
+
+<body onload="addTabFocus()">
+
+    <header>
+        <h1>Discover the Philippines</h1>
+        <p>An Accessible Interactive Photo Gallery</p>
+    </header>
+
+    <main>
+        <p class="instructions">
+            Hover over an image or use the Tab key to explore.
+        </p>
+
+        <div id="image" aria-live="polite">
+            Hover over an image below to display here.
+        </div>
+
+        <div class="gallery">
+
+            <img class="preview"
+                 src="images/mayon.jpg"
+                 alt="Mayon Volcano in Albay"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 src="images/bohol.jpg"
+                 alt="Chocolate Hills in Bohol"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 src="images/palawan.jpg"
+                 alt="Limestone cliffs and turquoise waters of El Nido, Palawan"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 src="images/banaue.jpg"
+                 alt="Green rice terraces in Banaue, Ifugao"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 src="images/boracay.jpg"
+                 alt="White sand beach and clear waters of Boracay"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+            <img class="preview"
+                 src="images/vigan.jpg"
+                 alt="Historic architecture along Calle Crisologo in Vigan"
+                 onmouseover="upDate(this)"
+                 onmouseout="unDo()"
+                 onmouseleave="unDo()"
+                 onfocus="upDate(this)"
+                 onblur="unDo()">
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Accessible Photo Gallery | Socito</p>
+    </footer>
+
+</body>
+</html>
